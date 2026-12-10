@@ -67,7 +67,7 @@ const SplashScreen = () => {
             <svg
               viewBox="0 0 240 170"
               className="h-full w-full overflow-visible"
-              aria-label="Saathi lotus"
+              aria-label="Hiyori lotus"
               role="img"
             >
               {/* Soft shadow */}
@@ -380,7 +380,7 @@ const SplashScreen = () => {
             }}
           >
             <h1 className="font-sans text-4xl font-semibold text-white drop-shadow-sm sm:text-5xl">
-              SAATHI
+              Hiyori
             </h1>
           </motion.div>
 

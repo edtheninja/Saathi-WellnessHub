@@ -357,7 +357,7 @@ const ReminderSettings = () => {
                   Daily reminders
                 </h2>
                 <p className="mt-1 text-xs text-muted-foreground">
-                  Let Saathi gently remind you to check in.
+                  Let Hiyori gently remind you to check in.
                 </p>
               </div>
             </div>

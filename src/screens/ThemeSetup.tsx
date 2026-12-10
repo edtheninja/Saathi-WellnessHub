@@ -41,7 +41,7 @@ export default function ThemeSetup() {
         </h1>
 
         <p className="text-center text-muted-foreground mb-6 text-sm">
-          Personalize your Saathi experience with a theme you like.
+          Personalize your Hiyori experience with a theme you like.
         </p>
 
         {/* Theme Grid */}

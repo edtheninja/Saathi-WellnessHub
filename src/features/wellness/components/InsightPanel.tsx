@@ -14,7 +14,7 @@ export default function InsightPanel({ insights }: Props) {
 
       {insights.length === 0 ? (
         <p className="text-muted-foreground">
-          Connect a device or continue using Saathi to generate personalized insights.
+          Connect a device or continue using Hiyori to generate personalized insights.
         </p>
       ) : (
         <div className="space-y-4">

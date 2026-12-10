@@ -381,7 +381,7 @@ const ChatScreen = () => {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 1,
-      text: "Hello! I'm SAATHI, your AI wellness companion. I'm here to listen and support you on your mental health journey. How are you feeling today?",
+      text: "Hello! I'm Yume, your AI wellness companion. I'm here to listen and support you on your mental health journey. How are you feeling today?",
       isBot: true,
       timestamp: new Date(),
     },
@@ -554,11 +554,11 @@ const ChatScreen = () => {
 
           <div>
             <h1 className="text-lg font-semibold text-primary-foreground">
-              SAATHI AI
+              Yume
             </h1>
 
             <p className="text-sm text-primary-foreground/80">
-              Your wellness companion
+              Your AI wellness companion
             </p>
           </div>
         </div>
@@ -663,7 +663,7 @@ const ChatScreen = () => {
               </p>
 
               <p className="text-xs text-muted-foreground">
-                Saathi is not emergency care. If you may hurt yourself,
+                Yume is not emergency care. If you may hurt yourself,
                 contact local emergency services or Tele-MANAS now.
               </p>
 

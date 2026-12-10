@@ -32,11 +32,11 @@ const TherapistAccess = () => {
 
   const emailSupport = () => {
     const subject = encodeURIComponent(
-      "Request for Mental Health Support through Saathi"
+      "Request for Mental Health Support through Hiyori"
     );
 
     const body = encodeURIComponent(
-      `Hello Saathi Support Team,
+      `Hello Hiyori Support Team,
 
 I am reaching out because I would like some support with my mental well-being.
 
@@ -46,10 +46,10 @@ What I am currently experiencing:
 What kind of support I am looking for:
 [Please describe what would be helpful.]
 
-I understand that Saathi is not a replacement for professional or emergency care. Please guide me toward the appropriate support if needed.
+I understand that Hiyori is not a replacement for professional or emergency care. Please guide me toward the appropriate support if needed.
 
 Thank you,
-Saathi User`
+Hiyori User`
     );
 
     window.location.href = `mailto:${SAATHI_SUPPORT_EMAIL}?subject=${subject}&body=${body}`;
@@ -171,14 +171,14 @@ Saathi User`
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
             <Mail className="h-5 w-5 text-primary" />
-            Contact Saathi Support
+            Contact Hiyori Support
           </CardTitle>
         </CardHeader>
 
         <CardContent className="space-y-4">
           <p className="text-sm leading-relaxed text-muted-foreground">
             If you would like help understanding which support option may be
-            appropriate for you, you can email the Saathi team. A draft
+            appropriate for you, you can email the Hiyori team. A draft
             message will be prepared for you automatically.
           </p>
 
@@ -189,7 +189,7 @@ Saathi User`
             className="h-12 w-full gap-2"
           >
             <Mail className="h-4 w-4" />
-            Email Saathi Support
+            Email Hiyori Support
           </Button>
         </CardContent>
       </Card>
@@ -205,7 +205,7 @@ Saathi User`
             </p>
 
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Saathi is not an emergency service. If you are in immediate
+              Hiyori is not an emergency service. If you are in immediate
               danger or need urgent assistance, contact emergency services or
               use the Tele-MANAS helpline for mental-health support.
             </p>

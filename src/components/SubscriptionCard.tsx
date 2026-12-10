@@ -25,7 +25,7 @@ export default function SubscriptionCard() {
             <Crown className="w-7 h-7 text-white" />
           </div>
           <div>
-            <h3 className="text-lg font-bold text-purple-950">Saathi Plus</h3>
+            <h3 className="text-lg font-bold text-purple-950">Hiyori Plus</h3>
             <p className="text-sm text-purple-900/60">
               {isSubscribed ? "You're subscribed — enjoy the full experience" : "Unlock the full wellness experience"}
             </p>
