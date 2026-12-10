@@ -90,7 +90,7 @@ const DeleteAccount = () => {
             Delete Account
           </h1>
           <p className="text-sm text-muted-foreground">
-            Permanently remove your Saathi account.
+            Permanently remove your Hiyori account.
           </p>
         </div>
       </div>
@@ -109,9 +109,9 @@ const DeleteAccount = () => {
               </h2>
 
               <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                Deleting your account permanently removes your Saathi account
+                Deleting your account permanently removes your Hiyori account
                 and associated wellness data. Once the deletion is completed,
-                the information cannot be recovered through Saathi.
+                the information cannot be recovered through Hiyori.
               </p>
             </div>
           </div>
@@ -127,12 +127,12 @@ const DeleteAccount = () => {
         <CardContent>
           <div className="space-y-3">
             {[
-              "Your Saathi profile",
+              "Your Hiyori profile",
               "Mood and wellness records",
               "Journal entries",
               "Meditation records",
               "Goals and progress data",
-              "Your Saathi authentication account",
+              "Your Hiyori authentication account",
             ].map((item) => (
               <div key={item} className="flex items-center gap-3">
                 <div className="flex h-7 w-7 items-center justify-center rounded-full bg-red-500/10">
@@ -152,7 +152,7 @@ const DeleteAccount = () => {
           <CardTitle className="text-lg">
             {showConfirmation
               ? "Confirm account deletion"
-              : "Ready to leave Saathi?"}
+              : "Ready to leave Hiyori?"}
           </CardTitle>
         </CardHeader>
 
@@ -269,7 +269,7 @@ const DeleteAccount = () => {
 
       {/* Safety note */}
       <p className="text-center text-xs leading-5 text-muted-foreground">
-        Changed your mind? You can keep your account and continue using Saathi
+        Changed your mind? You can keep your account and continue using Hiyori
         without deleting your existing wellness history.
       </p>
     </div>

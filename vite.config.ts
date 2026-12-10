@@ -185,8 +185,8 @@ export default defineConfig(() => ({
       ],
 
       manifest: {
-        name: "Saathi – Zen Companion",
-        short_name: "Saathi",
+        name: "Hiyori – Zen Companion",
+        short_name: "Hiyori",
         description:
           "Mood tracker, journal and meditations by Ansh Verma.",
 

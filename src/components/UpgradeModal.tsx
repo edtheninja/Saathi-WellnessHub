@@ -27,7 +27,7 @@ export default function UpgradeModal({ open, onClose, featureName }: Props) {
           Upgrade to unlock {featureName}
         </h3>
         <p className="text-sm text-purple-900/60 text-center">
-          {featureName} is a premium feature. Subscribe to Saathi Plus to unlock it, along with
+          {featureName} is a premium feature. Subscribe to Hiyori Plus to unlock it, along with
           weekly reports, community creation, and 1:1 psychiatrist sessions.
         </p>
 

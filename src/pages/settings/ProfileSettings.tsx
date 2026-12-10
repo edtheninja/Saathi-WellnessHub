@@ -93,7 +93,7 @@ const ProfileSettings = () => {
           </h1>
 
           <p className="text-sm text-muted-foreground">
-            Manage the information connected to your Saathi profile.
+            Manage the information connected to your Hiyori profile.
           </p>
         </header>
 
@@ -106,11 +106,11 @@ const ProfileSettings = () => {
 
             <div>
               <h2 className="text-lg font-semibold">
-                {userName || "Saathi Member"}
+                {userName || "Hiyori Member"}
               </h2>
 
               <p className="text-sm text-muted-foreground">
-                Your Saathi profile
+                Your Hiyori profile
               </p>
             </div>
           </div>
@@ -170,7 +170,7 @@ const ProfileSettings = () => {
             </div>
 
             <p className="text-xs text-muted-foreground">
-              Your email is managed by your Saathi account.
+              Your email is managed by your Hiyori account.
             </p>
           </div>
 
@@ -208,7 +208,7 @@ const ProfileSettings = () => {
               </h2>
 
               <p className="text-xs text-muted-foreground">
-                Your Saathi account is active.
+                Your Hiyori account is active.
               </p>
             </div>
           </div>

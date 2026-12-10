@@ -658,7 +658,7 @@ export default function ProfileScreen() {
 
                     {isSubscribed ? (
                       <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary bg-primary/10 rounded-full px-3 py-1 w-fit">
-                        <Crown className="w-3.5 h-3.5" /> Saathi Plus Member
+                        <Crown className="w-3.5 h-3.5" /> Hiyori Plus Member
                       </span>
                     ) : (
                       <Button
@@ -925,7 +925,7 @@ export default function ProfileScreen() {
 
         {/* App Info */}
         <div className="mt-4 text-center text-sm text-muted-foreground/60">
-          <p>SAATHI v1.0.0</p>
+          <p>Hiyori v1.0.0</p>
           <p>Your companion in mental wellness</p>
         </div>
 

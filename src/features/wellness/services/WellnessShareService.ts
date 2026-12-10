@@ -264,7 +264,7 @@ class WellnessShareService {
 
   async downloadJpeg(
     element: HTMLElement,
-    filename = "saathi-weekly-wellness.jpg",
+    filename = "hiyori-weekly-wellness.jpg",
   ) {
     const dataUrl = await toJpeg(element, {
       quality: 0.95,
@@ -281,7 +281,7 @@ class WellnessShareService {
 
   async downloadPdf(
     element: HTMLElement,
-    filename = "saathi-weekly-wellness.pdf",
+    filename = "hiyori-weekly-wellness.pdf",
   ) {
     const dataUrl = await toPng(element, {
       pixelRatio: 2,

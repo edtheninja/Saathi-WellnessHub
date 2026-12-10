@@ -44,7 +44,7 @@ const BottomNav = () => {
     },
     {
       icon: MessageCircle,
-      label: "Chat",
+      label: "Yume",
       path: "/chat",
       mobile: true,
     },

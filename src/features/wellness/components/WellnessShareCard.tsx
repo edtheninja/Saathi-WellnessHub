@@ -140,7 +140,7 @@ export default function WellnessShareCard({
         >
           <div className="text-center">
             <div className="mb-2 text-sm font-semibold uppercase tracking-[0.25em] text-slate-400">
-              Saathi
+              Hiyori
             </div>
 
             <h2 className="text-2xl font-bold">
@@ -219,7 +219,7 @@ export default function WellnessShareCard({
           <div className="mt-8 border-t border-slate-100 pt-5 text-center">
             <p className="text-xs text-slate-400">
               Small steps. Better days. Together
-              with Saathi.
+              with Hiyori.
             </p>
           </div>
         </div>

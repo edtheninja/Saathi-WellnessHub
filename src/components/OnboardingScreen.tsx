@@ -1194,7 +1194,7 @@ const LotusIcon = () => {
           </motion.div>
 
           <span className="text-sm font-semibold tracking-wide text-[#183568]">
-            SAATHI
+            Hiyori
           </span>
         </div>
 

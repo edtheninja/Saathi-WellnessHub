@@ -81,7 +81,7 @@ const PrivacySettings = () => {
               Privacy & Data
             </h1>
             <p className="text-sm text-muted-foreground">
-              Control how your Saathi data is used and shared.
+              Control how your Hiyori data is used and shared.
             </p>
           </div>
         </div>
@@ -97,7 +97,7 @@ const PrivacySettings = () => {
           <div className="space-y-1">
             <h2 className="font-semibold">Your privacy comes first</h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Saathi is designed to keep your personal wellness information
+              Hiyori is designed to keep your personal wellness information
               private. Use the controls below to decide which optional
               features are enabled.
             </p>
@@ -142,7 +142,7 @@ const PrivacySettings = () => {
               <div>
                 <p className="font-medium">Community Sharing</p>
                 <p className="text-sm text-muted-foreground">
-                  Allow optional sharing of moments through the Saathi
+                  Allow optional sharing of moments through the Hiyori
                   community.
                 </p>
               </div>
@@ -165,7 +165,7 @@ const PrivacySettings = () => {
               <div>
                 <p className="font-medium">Wellness Data</p>
                 <p className="text-sm text-muted-foreground">
-                  Allow Saathi features to use your wellness activity to
+                  Allow Hiyori features to use your wellness activity to
                   provide progress insights.
                 </p>
               </div>
@@ -188,7 +188,7 @@ const PrivacySettings = () => {
               <div>
                 <p className="font-medium">Anonymous Analytics</p>
                 <p className="text-sm text-muted-foreground">
-                  Allow anonymous usage information to help improve Saathi.
+                  Allow anonymous usage information to help improve Hiyori.
                 </p>
               </div>
             </div>

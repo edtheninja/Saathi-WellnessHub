@@ -18,7 +18,7 @@ const SUPPORT_EMAILS = [
 
 const About = () => {
   const openEmail = (email: string) => {
-    const subject = encodeURIComponent("Saathi Support");
+    const subject = encodeURIComponent("Hiyori Support");
     window.location.href = `mailto:${email}?subject=${subject}`;
   };
 
@@ -36,7 +36,7 @@ const About = () => {
             </div>
 
             <p className="mb-2 text-sm font-medium text-primary">
-              Saathi · Zen Companion
+              Hiyori · Zen Companion
             </p>
 
             <h1 className="text-3xl font-bold tracking-tight text-foreground">
@@ -45,7 +45,7 @@ const About = () => {
             </h1>
 
             <p className="mt-4 max-w-2xl text-sm leading-7 text-muted-foreground">
-              Saathi is a digital mental wellness companion designed to support
+              Hiyori is a digital mental wellness companion designed to support
               individuals in cultivating emotional balance, self-awareness,
               and mindful habits in their everyday lives.
             </p>
@@ -71,7 +71,7 @@ const About = () => {
 
           <p className="text-sm leading-7 text-muted-foreground">
             We believe mental well-being is a journey, not a destination.
-            Saathi provides thoughtful tools such as mood tracking, guided
+            Hiyori provides thoughtful tools such as mood tracking, guided
             mindfulness activities, journaling, music therapy, and wellness
             reminders to encourage reflection, consistency, and emotional
             clarity.
@@ -82,7 +82,7 @@ const About = () => {
               <Heart className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
 
               <p className="text-sm font-medium leading-6 text-foreground">
-                Your everyday moments matter. Saathi is built to help you
+                Your everyday moments matter. Hiyori is built to help you
                 notice them, reflect on them, and build healthier habits over
                 time.
               </p>
@@ -100,7 +100,7 @@ const About = () => {
             </div>
 
             <div>
-              <h2 className="font-semibold">What Saathi is here for</h2>
+              <h2 className="font-semibold">What Hiyori is here for</h2>
               <p className="text-xs text-muted-foreground">
                 Tools for everyday self-awareness.
               </p>
@@ -179,7 +179,7 @@ const About = () => {
             <h2 className="font-semibold">A supportive space</h2>
 
             <p className="mt-2 text-sm leading-6 text-muted-foreground">
-              Whether you use Saathi as a guest or registered user, our goal
+              Whether you use Hiyori as a guest or registered user, our goal
               is to provide a safe and supportive environment for reflection
               and emotional awareness.
             </p>
@@ -193,7 +193,7 @@ const About = () => {
           <p className="text-sm font-semibold">An important note</p>
 
           <p className="mt-2 text-sm leading-6 text-muted-foreground">
-            Saathi does not replace professional medical or psychological care.
+            Hiyori does not replace professional medical or psychological care.
             It serves as a companion to help users build healthier habits and
             emotional awareness.
           </p>
@@ -211,7 +211,7 @@ const About = () => {
             <div>
               <h2 className="font-semibold">Get in touch</h2>
               <p className="text-xs text-muted-foreground">
-                Questions or concerns about Saathi?
+                Questions or concerns about Hiyori?
               </p>
             </div>
           </div>
