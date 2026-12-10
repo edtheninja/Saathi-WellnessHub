@@ -75,7 +75,7 @@ const WellnessSettings = () => {
     {
       key: "meditationSuggestions" as const,
       title: "Meditation Suggestions",
-      description: "Allow Saathi to highlight meditation activities.",
+      description: "Allow Hiyori to highlight meditation activities.",
       icon: Brain,
     },
     {
@@ -96,7 +96,7 @@ const WellnessSettings = () => {
           </h1>
 
           <p className="text-sm text-muted-foreground">
-            Personalize how Saathi supports your wellness routine.
+            Personalize how Hiyori supports your wellness routine.
           </p>
         </header>
 

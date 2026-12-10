@@ -117,7 +117,7 @@ export default function Settings() {
           </h1>
 
           <p className="text-sm text-muted-foreground">
-            Make Saathi feel right for you.
+            Make Hiyori feel right for you.
           </p>
         </header>
 
@@ -195,8 +195,8 @@ export default function Settings() {
         <Section title="SUPPORT">
           <Row
             icon={<Info className="h-5 w-5 text-sky-400" />}
-            label="About Saathi"
-            description="Learn more about your companion"
+            label="About Hiyori"
+            description="Learn more about the app"
             onClick={() => navigate("/settings/about")}
           />
 
@@ -215,7 +215,7 @@ export default function Settings() {
           <Row
             icon={<LogOut className="h-5 w-5 text-slate-400" />}
             label="Log Out"
-            description="Sign out of your Saathi account"
+            description="Sign out of your Hiyori account"
             onClick={() => navigate("/auth")}
           />
         </Section>
@@ -225,7 +225,7 @@ export default function Settings() {
           <Row
             icon={<Trash2 className="h-5 w-5 text-red-400" />}
             label="Delete Account"
-            description="Permanently remove your Saathi account"
+            description="Permanently remove your Hiyori account"
             danger
             onClick={() => navigate("/settings/delete-account")}
           />

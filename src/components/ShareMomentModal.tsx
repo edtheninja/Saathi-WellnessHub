@@ -98,7 +98,7 @@ async function fetchProfileAndStats(): Promise<ProfileResponse> {
       user.user_metadata?.full_name?.trim() ||
       user.user_metadata?.name?.trim() ||
       user.email?.split("@")[0] ||
-      "Saathi Mind",
+      "Hiyori Mind",
     stats: {
       ...getActivityStreaks(activity),
       moodAverage: scoredMoods.length ? Math.round(moodTotal / scoredMoods.length) : 0,
@@ -195,7 +195,7 @@ function WellnessStatsCard({
       <div className={`relative z-10 ${isExport ? "space-y-5" : "space-y-4 sm:space-y-5"}`}>
         <div className="flex items-start justify-between gap-3 sm:gap-4">
           <div className="min-w-0 flex-1">
-            <p className="text-xs sm:text-sm font-medium text-white/80">Saathi</p>
+            <p className="text-xs sm:text-sm font-medium text-white/80">Hiyori</p>
             <h2 className="mt-0.5 sm:mt-1 text-xl sm:text-2xl font-bold truncate">My Wellness Journey</h2>
             <p className="mt-0.5 text-xs sm:text-sm text-white/75 truncate">
               Your progress, one day at a time
@@ -366,7 +366,9 @@ export default function ShareMomentModal({ open, onClose }: Props) {
     if (document.fonts?.ready) {
       try {
         await document.fonts.ready;
-      } catch {}
+      } catch {
+        // Export with the available fonts if loading fails.
+      }
     }
 
     const width = 440;
@@ -400,7 +402,7 @@ export default function ShareMomentModal({ open, onClose }: Props) {
       const imageUrl = await generateCardImage();
 
       const link = document.createElement("a");
-      link.download = "saathi-wellness-journey.png";
+      link.download = "hiyori-wellness-journey.png";
       link.href = imageUrl;
       link.click();
     } catch (err) {
@@ -425,7 +427,7 @@ export default function ShareMomentModal({ open, onClose }: Props) {
         setTimeout(() => setCopied(false), 2500);
       } else {
         await navigator.clipboard.writeText(
-          `My Wellness Progress on Saathi 🌱\nWellness Score: ${stats.wellnessScore}/100\nStreak: ${stats.streak} days\nStatus: ${stats.wellnessStatus}`,
+          `My Wellness Progress on Hiyori 🌱\nWellness Score: ${stats.wellnessScore}/100\nStreak: ${stats.streak} days\nStatus: ${stats.wellnessStatus}`,
         );
         setCopied(true);
         setTimeout(() => setCopied(false), 2500);
@@ -445,14 +447,14 @@ export default function ShareMomentModal({ open, onClose }: Props) {
 
       const blob = await fetch(imageUrl).then((response) => response.blob());
 
-      const file = new File([blob], "saathi-wellness-journey.png", {
+      const file = new File([blob], "hiyori-wellness-journey.png", {
         type: "image/png",
       });
 
       if (navigator.share && navigator.canShare?.({ files: [file] })) {
         await navigator.share({
           title: "My Wellness Journey 🌱",
-          text: "My wellness progress with Saathi",
+          text: "My wellness progress with Hiyori",
           files: [file],
         });
         return;
@@ -460,7 +462,7 @@ export default function ShareMomentModal({ open, onClose }: Props) {
 
       await shareToSocial({
         title: "My Wellness Journey 🌱",
-        text: `My wellness progress with Saathi.\n\nWellness Score: ${stats.wellnessScore}/100\nLongest Streak: ${Math.max(
+        text: `My wellness progress with Hiyori.\n\nWellness Score: ${stats.wellnessScore}/100\nLongest Streak: ${Math.max(
           stats.bestStreak,
           stats.streak,
         )} days`,
@@ -479,7 +481,7 @@ export default function ShareMomentModal({ open, onClose }: Props) {
         {/* Header */}
         <div className="flex items-center justify-between border-b px-4 py-4 sm:px-8 sm:py-5">
           <div>
-            <p className="text-sm font-medium text-primary">Saathi Wellness</p>
+            <p className="text-sm font-medium text-primary">Hiyori Wellness</p>
             <h1 className="text-2xl font-bold sm:text-3xl">Share My Progress</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Your wellness journey, beautifully captured.

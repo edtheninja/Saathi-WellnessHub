@@ -84,7 +84,7 @@ const SecuritySettings = () => {
               <h2 className="font-medium">Account Security</h2>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Your Saathi account authentication is securely managed
+                Your Hiyori account authentication is securely managed
                 through your account provider.
               </p>
             </div>
@@ -100,7 +100,7 @@ const SecuritySettings = () => {
             </h2>
 
             <p className="mt-1 text-xs text-muted-foreground">
-              Choose a new password for your Saathi account.
+              Choose a new password for your Hiyori account.
             </p>
           </div>
 
@@ -217,7 +217,7 @@ const SecuritySettings = () => {
               <h2 className="font-medium">Sign Out</h2>
 
               <p className="mt-1 text-sm text-muted-foreground">
-                Sign out of your current Saathi account.
+                Sign out of your current Hiyori account.
               </p>
             </div>
 

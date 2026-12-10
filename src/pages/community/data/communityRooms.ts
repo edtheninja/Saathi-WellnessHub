@@ -110,7 +110,7 @@ export const communityRooms: Record<string, ChatRoom> = {
     id: "announcements",
     name: "📢 Community Updates",
     type: "announcement",
-    topic: "Latest news from Saathi",
+    topic: "Latest news from Hiyori",
     description:
       "New features, wellness programs and updates.",
     memberCount: 0,

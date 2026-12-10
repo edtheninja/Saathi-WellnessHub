@@ -30,6 +30,8 @@ import WellnessScoreEngine from "@/features/wellness/services/WellnessScoreEngin
 /*                                Local music                                 */
 /* -------------------------------------------------------------------------- */
 
+const MUSIC_ARTIST_LABEL = "Hiyori Music";
+
 const musicModules = import.meta.glob(
   "/src/assets/Music/*.{mp3,wav,ogg,m4a,webm}",
   {
@@ -334,7 +336,9 @@ export default function MusicScreen() {
       if (Number.isFinite(parsed) && parsed > 0 && parsed <= 100) {
         return Math.round(parsed);
       }
-    } catch {}
+    } catch {
+      // Use the default energy if browser storage is unavailable.
+    }
     return null;
   }, [location.state]);
 
@@ -1762,7 +1766,7 @@ export default function MusicScreen() {
   const filteredTracks = useMemo(() => {
     const query = search.trim().toLowerCase();
 
-    if (!query) {
+    if (!query || MUSIC_ARTIST_LABEL.toLowerCase().includes(query)) {
       return tracks;
     }
 
@@ -1878,7 +1882,9 @@ export default function MusicScreen() {
           const finalVal = Math.round(value);
           try {
             localStorage.setItem("saathi_latest_energy", String(finalVal));
-          } catch {}
+          } catch {
+            // Keep the resolved energy in component state if caching fails.
+          }
           if (!cancelled) {
             setFinalEnergyLevel(finalVal);
             setHasFinalEnergy(true);
@@ -2148,7 +2154,7 @@ export default function MusicScreen() {
           <div className="mb-2 flex items-center gap-2 text-sm font-medium text-primary">
             <Music2 className="h-4 w-4" />
 
-            <span>Saathi Music</span>
+            <span>{MUSIC_ARTIST_LABEL}</span>
           </div>
 
           <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl">
@@ -2205,7 +2211,7 @@ export default function MusicScreen() {
                   </h2>
 
                   <p className="mt-1 truncate text-sm text-muted-foreground">
-                    {currentTrack?.artist || "Add music to src/assets/Music"}
+                    {currentTrack ? MUSIC_ARTIST_LABEL : "Add music to src/assets/Music"}
                   </p>
                 </div>
 
@@ -2461,7 +2467,7 @@ export default function MusicScreen() {
                             </p>
 
                             <p className="mt-0.5 truncate text-xs text-muted-foreground">
-                              {track.artist}
+                              {MUSIC_ARTIST_LABEL}
                             </p>
                           </div>
 
@@ -2531,7 +2537,7 @@ export default function MusicScreen() {
                         </p>
 
                         <p className="mt-1 truncate text-xs text-muted-foreground">
-                          {track.artist}
+                          {MUSIC_ARTIST_LABEL}
                         </p>
                       </div>
 

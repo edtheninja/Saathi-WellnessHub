@@ -439,7 +439,7 @@ const AuthScreen = () => {
               <svg
                 viewBox="0 0 240 170"
                 className="h-full w-full overflow-visible"
-                aria-label="Saathi lotus"
+                aria-label="Hiyori lotus"
                 role="img"
               >
                 {/* left petal */}
@@ -506,7 +506,7 @@ const AuthScreen = () => {
             </div>
 
             <h1 className="text-3xl font-semibold tracking-[0.12em] text-[#34435d] sm:text-4xl">
-              SAATHI
+              Hiyori
             </h1>
 
             <p className="mt-2 text-sm font-medium tracking-wide text-[#66758f] sm:text-base">

@@ -1,12 +1,12 @@
 {
-  "name": "SAATHI",
-  "short_name": "SAATHI",
+  "name": "Hiyori",
+  "short_name": "Hiyori",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#2a8f6b",
-  "description": "SAATHI – Your Mental Wellness Companion",
+  "description": "Hiyori – Your Mental Wellness Companion",
   "icons": [
     {
       "src": "icons/icon-192x192.png",

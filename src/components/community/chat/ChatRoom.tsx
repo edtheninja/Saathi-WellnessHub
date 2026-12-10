@@ -26,6 +26,34 @@ interface SocketMessagePayload {
   reactions?: ChatMessage["reactions"];
 }
 
+type HistoryReaction =
+  | { emoji: string; user_id: string }
+  | { emoji: string; users: string[] };
+
+interface HistoryMessagePayload extends Omit<SocketMessagePayload, "reactions"> {
+  sender_avatar?: string;
+  reply_sender_name?: string;
+  reply_content?: string;
+  reactions?: HistoryReaction[];
+  support_reactions?: ChatMessage["supportReactions"];
+}
+
+function groupHistoryReactions(reactions: HistoryReaction[]) {
+  const usersByEmoji = new Map<string, string[]>();
+
+  for (const reaction of reactions) {
+    const users = usersByEmoji.get(reaction.emoji) ?? [];
+    if ("users" in reaction) {
+      users.push(...reaction.users);
+    } else {
+      users.push(reaction.user_id);
+    }
+    usersByEmoji.set(reaction.emoji, users);
+  }
+
+  return Array.from(usersByEmoji, ([emoji, users]) => ({ emoji, users }));
+}
+
 export default function ChatRoom({ room }: Props) {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [reply, setReply] = useState<{
@@ -81,7 +109,7 @@ export default function ChatRoom({ room }: Props) {
           throw new Error(`Failed to load messages: ${response.status}`);
         }
 
-        const result = await response.json();
+        const { data }: { data?: HistoryMessagePayload[] } = await response.json();
 
         if (cancelled) return;
 
@@ -96,17 +124,17 @@ export default function ChatRoom({ room }: Props) {
         );
 
         setMessages(
-          (result.data ?? []).map((item: any) => ({
+          (data ?? []).map((item): ChatMessage => ({
             id: item.id,
             roomId: item.room_id,
 
             sender: {
               id: item.sender_id,
-              name: item.sender_name ?? "Saathi member",
+              name: item.sender_name ?? "Hiyori member",
               avatar: item.sender_avatar,
             },
 
-            message_type: item.message_type ?? "text",
+            type: item.message_type ?? "text",
 
             content: item.content,
 
@@ -124,7 +152,7 @@ export default function ChatRoom({ room }: Props) {
 
             support: item.support,
 
-            reactions: item.reactions ?? [],
+            reactions: groupHistoryReactions(item.reactions ?? []),
 
             supportReactions: item.support_reactions ?? [],
           })),
@@ -152,7 +180,7 @@ export default function ChatRoom({ room }: Props) {
 
         sender: {
           id: item.sender_id,
-          name: item.sender_name ?? "Saathi member",
+          name: item.sender_name ?? "Hiyori member",
         },
 
         type: item.message_type ?? "text",
@@ -204,17 +232,18 @@ export default function ChatRoom({ room }: Props) {
       if (userId !== currentUserId) setIsTyping(typing);
     };
 
+    const onPresence = ({ count }: { count: number }) => setOnlineCount(count);
+
     socket.on("message:new", onMessage);
     socket.on("message:reaction", onReaction);
     socket.on("typing:update", onTyping);
-    socket.on("room:presence", ({ count }: { count: number }) =>
-      setOnlineCount(count),
-    );
+    socket.on("room:presence", onPresence);
     return () => {
       socket.emit("room:leave", room.id);
       socket.off("message:new", onMessage);
       socket.off("message:reaction", onReaction);
       socket.off("typing:update", onTyping);
+      socket.off("room:presence", onPresence);
     };
   }, [room.id, currentUserId]);
 

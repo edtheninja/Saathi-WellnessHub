@@ -388,7 +388,7 @@ const Emergency = () => {
                 </div>
 
                 <p className="mt-1 text-sm leading-6 text-muted-foreground">
-                  Choose who Saathi should contact first during an SOS.
+                  Choose who Hiyori should contact first during an SOS.
                 </p>
               </div>
             </div>
@@ -595,7 +595,7 @@ const Emergency = () => {
 
           {contacts.length > 0 && (
             <p className="mt-4 text-xs leading-5 text-muted-foreground">
-              You control the order. Priority 1 is the person Saathi should
+              You control the order. Priority 1 is the person Hiyori should
               try first.
             </p>
           )}
@@ -814,7 +814,7 @@ const Emergency = () => {
       {/* Final safety note */}
       <div className="rounded-2xl border border-border/50 bg-card p-4">
         <p className="text-center text-xs leading-5 text-muted-foreground">
-          Saathi provides quick access to support services but does not replace
+          Hiyori provides quick access to support services but does not replace
           emergency responders, doctors, mental-health professionals, police,
           child-protection services, or other authorities.
         </p>

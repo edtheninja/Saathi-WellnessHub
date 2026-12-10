@@ -15,7 +15,7 @@ export default function RecommendationSection({
         </h3>
 
         <p className="mt-2 text-sm text-muted-foreground">
-          Sync your device and continue using Saathi to receive personalized recommendations.
+          Sync your device and continue using Hiyori to receive personalized recommendations.
         </p>
       </div>
     );

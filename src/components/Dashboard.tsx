@@ -596,7 +596,7 @@ export default function Dashboard(): JSX.Element {
 
   const quickActions = [
     {
-      title: "AI Companion",
+      title: "Yume",
       icon: MessageCircle,
       route: "/chat",
       gradient:
@@ -1752,7 +1752,7 @@ export default function Dashboard(): JSX.Element {
                   <div className="flex items-center gap-2">
 
                     <h2 className="text-xl font-bold tracking-tight text-primary">
-                      Saathi Insight
+                      Hiyori Insight
                     </h2>
 
                     <span className="rounded-full border border-violet-200 bg-violet-50 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-violet-600">
@@ -1839,7 +1839,7 @@ export default function Dashboard(): JSX.Element {
                 </h3>
 
                 <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-muted-foreground">
-                  Saathi can turn your recent wellness activity into a simple supportive insight.
+                  Hiyori can turn your recent wellness activity into a simple supportive insight.
                 </p>
 
                 {predictionError && (
@@ -2044,7 +2044,7 @@ export default function Dashboard(): JSX.Element {
 
       <main className="relative z-10 mx-auto mt-8 max-w-7xl space-y-8 px-6 pb-32 sm:px-8">
 
-        <section aria-label="Saathi Plus">
+        <section aria-label="Hiyori Plus">
           <SubscriptionCard />
         </section>
 

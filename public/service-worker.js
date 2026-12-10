@@ -13,7 +13,7 @@ self.addEventListener("push", (event) => {
   if (!event.data) return;
   try {
     const data = event.data.json();
-    const title = data.title || "Saathi Wellness";
+    const title = data.title || "Hiyori Wellness";
     const options = {
       body: data.body || "",
       icon: "/icons/icon-192x192.png",
@@ -24,7 +24,7 @@ self.addEventListener("push", (event) => {
   } catch {
     const text = event.data.text();
     event.waitUntil(
-      self.registration.showNotification("Saathi Wellness", {
+      self.registration.showNotification("Hiyori Wellness", {
         body: text,
         icon: "/icons/icon-192x192.png",
         badge: "/icons/icon-192x192.png",
