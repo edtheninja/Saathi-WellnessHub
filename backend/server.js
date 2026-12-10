@@ -26,7 +26,13 @@ const allowedOrigin =
   process.env.CLIENT_ORIGIN ||
   "https://saathi-wellness-hub.vercel.app,http://localhost:5173";
 
-const allowedOrigins = allowedOrigin.split(",").map((origin) => origin.trim());
+const allowedOrigins = [
+  ...new Set([
+    ...allowedOrigin.split(",").map((origin) => origin.trim()),
+    "https://saathi-wellness-hub.vercel.app",
+    "https://hiyori-wellness-hub.vercel.app",
+  ]),
+];
 
 const frontendOrigin = allowedOrigins[0];
 
