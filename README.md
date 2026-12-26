@@ -1,4 +1,4 @@
-# 🌿 Saathi — Your AI Wellness Companion
+# 🌿 Hiyori — Your AI Wellness Companion
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active%20Development-success?style=for-the-badge" />
