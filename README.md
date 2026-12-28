@@ -18,7 +18,7 @@ A modern AI-powered mental wellness platform designed to help individuals unders
 
 **Hiyori** is a comprehensive digital wellness platform that aims to make mental health support more accessible, engaging, and personalized.
 
-Rather than being just another mood tracker, Saathi combines emotional journaling, meditation, wellness analytics, AI companionship, and community support into one unified ecosystem.
+Rather than being just another mood tracker, hiyori combines emotional journaling, meditation, wellness analytics, AI companionship, and community support into one unified ecosystem.
 
 The vision is to build an emotionally intelligent companion capable of understanding users through their daily interactions while maintaining privacy, trust, and accessibility.
 
@@ -293,7 +293,7 @@ npm run build
 
 Our vision is to create a digital companion that supports mental wellness through empathy, technology, and thoughtful design.
 
-Saathi aims to become more than a wellness application—it strives to be a trusted companion that helps users build healthier habits, reflect on their emotions, and access supportive resources while maintaining privacy and user control.
+hiyori aims to become more than a wellness application—it strives to be a trusted companion that helps users build healthier habits, reflect on their emotions, and access supportive resources while maintaining privacy and user control.
 
 ---
 
